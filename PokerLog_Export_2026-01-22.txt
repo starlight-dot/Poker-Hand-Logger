@@ -1,0 +1,927 @@
+[supercup] Lv.5
+[#1] CO 5s5d
+Board: Kc Kd Jd 5c 3h
+Blinds: 300/500 (500)
+UTG Fold | Pot: 2.6bb (1,300)
+UTG+1 Fold | Pot: 2.6bb (1,300)
+LJ Fold | Pot: 2.6bb (1,300)
+HJ Fold | Pot: 2.6bb (1,300)
+CO Raise 2bb (1,000) | Pot: 4.6bb (2,300)
+BTN Fold | Pot: 4.6bb (2,300)
+SB Fold | Pot: 4.6bb (2,300)
+BB Call 2bb (1,000) | Pot: 4.6bb (2,300)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 4.6bb (2,300)
+CO Bet 2bb (1,000) | Pot: 6.6bb (3,300)
+BB Raise 5bb (2,500) | Pot: 11.6bb (5,800)
+CO Call 5bb (2,500) | Pot: 14.6bb (7,300)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 14.6bb (7,300)
+CO Check | Pot: 14.6bb (7,300)
+
+====== TURN ======
+
+====== RIVER ======
+BB Bet 11bb (5,500) | Pot: 25.6bb (12,800)
+CO Raise 40bb (20,000) | Pot: 65.6bb (32,800)
+BB Call 40bb (20,000) | Pot: 94.6bb (47,300)
+
+[SHOWDOWN]
+CO: 5s5d vs BB: QsJh
+WINNER: CO | Pot: 94.6bb (47,300)
+
+====================
+
+[supercup] Lv.6
+[#1] BTN As6s
+Board: 4h 5h Kc Jc 9s
+Blinds: 300/600 (600)
+UTG Call 1bb (600) | Pot: 3.5bb (2,100)
+LJ Raise 2bb (1,200) | Pot: 5.5bb (3,300)
+HJ Fold | Pot: 5.5bb (3,300)
+CO Fold | Pot: 5.5bb (3,300)
+BTN Call 2bb (1,200) | Pot: 7.5bb (4,500)
+SB Fold | Pot: 7.5bb (4,500)
+BB Call 2bb (1,200) | Pot: 7.5bb (4,500)
+UTG Call 2bb (1,200) | Pot: 8.5bb (5,100)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 8.5bb (5,100)
+UTG Check | Pot: 8.5bb (5,100)
+LJ Check | Pot: 8.5bb (5,100)
+BTN Check | Pot: 8.5bb (5,100)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 8.5bb (5,100)
+UTG Check | Pot: 8.5bb (5,100)
+LJ Check | Pot: 8.5bb (5,100)
+BTN Check | Pot: 8.5bb (5,100)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 8.5bb (5,100)
+UTG Check | Pot: 8.5bb (5,100)
+LJ Check | Pot: 8.5bb (5,100)
+BTN Bet 8.333333333333334bb (5,000) | Pot: 16.8bb (10,100)
+BB Fold | Pot: 16.8bb (10,100)
+UTG Fold | Pot: 16.8bb (10,100)
+LJ Fold | Pot: 16.8bb (10,100)
+WINNER: BTN | Pot: 16.8bb (10,100)
+
+====================
+
+[supercup] Lv.7
+[#1] UTG QcQd
+Board: Jc 5d 3s 8c Ah
+Blinds: 400/800 (800)
+UTG Raise 2bb (1,600) | Pot: 4.5bb (3,600)
+UTG+1 Fold | Pot: 4.5bb (3,600)
+LJ Call 2bb (1,600) | Pot: 6.5bb (5,200)
+HJ Call 2bb (1,600) | Pot: 8.5bb (6,800)
+CO Fold | Pot: 8.5bb (6,800)
+BTN Call 2bb (1,600) | Pot: 10.5bb (8,400)
+SB Raise 12.5bb (10,000) | Pot: 22.5bb (18,000)
+BB Fold | Pot: 22.5bb (18,000)
+UTG ALL-IN 11.1bb (8,900) | Pot: 33.6bb (26,900)
+LJ Fold | Pot: 33.6bb (26,900)
+HJ Fold | Pot: 33.6bb (26,900)
+BTN Fold | Pot: 33.6bb (26,900)
+UTG ALL-IN & CALL (Showdown)
+
+[SHOWDOWN]
+UTG: QcQd vs SB: KcJd
+WINNER: UTG | Pot: 33.6bb (26,900)
+
+====================
+
+[supercup] Lv.7
+[#2] SB Qc4d
+Board: Ts 2h Ks 3d 4c
+Blinds: 400/800 (800)
+UTG Fold | Pot: 2.5bb (2,000)
+LJ Fold | Pot: 2.5bb (2,000)
+HJ Raise 2bb (1,600) | Pot: 4.5bb (3,600)
+CO Fold | Pot: 4.5bb (3,600)
+BTN Raise 6.25bb (5,000) | Pot: 10.8bb (8,600)
+SB Fold | Pot: 10.8bb (8,600)
+BB Fold | Pot: 10.8bb (8,600)
+HJ ALL-IN 100.0bb (80,000) | Pot: 110.8bb (88,600)
+SB ALL-IN & CALL (Showdown)
+
+[SHOWDOWN]
+SB: Qc4d vs HJ: 3h3s vs BTN: 7h7c
+WINNER: HJ | Pot: 110.8bb (88,600)
+
+====================
+
+[supercup] Lv.7
+[#3] LJ As7s
+Board: Qs Js 5s 3d 8d
+Blinds: 400/800 (800)
+UTG Fold | Pot: 2.5bb (2,000)
+LJ Raise 2bb (1,600) | Pot: 4.5bb (3,600)
+HJ Fold | Pot: 4.5bb (3,600)
+CO Fold | Pot: 4.5bb (3,600)
+BTN Fold | Pot: 4.5bb (3,600)
+SB Call 2bb (1,600) | Pot: 6bb (4,800)
+BB Call 2bb (1,600) | Pot: 6bb (4,800)
+
+====== PREFLOP ======
+
+====== FLOP ======
+SB Check | Pot: 6bb (4,800)
+BB Check | Pot: 6bb (4,800)
+LJ Bet 2bb (1,600) | Pot: 8bb (6,400)
+SB Call 2bb (1,600) | Pot: 10bb (8,000)
+BB Fold | Pot: 10bb (8,000)
+
+====== FLOP ======
+
+====== TURN ======
+SB Check | Pot: 10bb (8,000)
+LJ Bet 2.5bb (2,000) | Pot: 12.5bb (10,000)
+SB Raise 12.5bb (10,000) | Pot: 25bb (20,000)
+LJ Call 12.5bb (10,000) | Pot: 35bb (28,000)
+
+====== TURN ======
+
+====== RIVER ======
+SB Bet 34.375bb (27,500) | Pot: 69.4bb (55,500)
+LJ ALL-IN 66.4bb (53,100) | Pot: 135.8bb (108,600)
+SB Call 66.4bb (53,120) | Pot: 167.8bb (134,220)
+
+[SHOWDOWN]
+LJ: As7s vs SB: 3sTs
+WINNER: LJ | Pot: 167.8bb (134,220)
+
+====================
+
+[supercup] Lv.7
+[#4] BB 4hTh
+Board: 4s 2h 8d Ts 7d
+Blinds: 400/800 (800)
+UTG Fold | Pot: 2.5bb (2,000)
+LJ Raise 2bb (1,600) | Pot: 4.5bb (3,600)
+HJ Fold | Pot: 4.5bb (3,600)
+CO Call 2bb (1,600) | Pot: 6.5bb (5,200)
+BTN Call 2bb (1,600) | Pot: 8.5bb (6,800)
+SB Fold | Pot: 8.5bb (6,800)
+BB Call 2bb (1,600) | Pot: 8.5bb (6,800)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 8.5bb (6,800)
+LJ Check | Pot: 8.5bb (6,800)
+CO Check | Pot: 8.5bb (6,800)
+BTN Check | Pot: 8.5bb (6,800)
+
+====== FLOP ======
+
+====== TURN ======
+BB Bet 3.75bb (3,000) | Pot: 12.3bb (9,800)
+LJ Call 3.75bb (3,000) | Pot: 16bb (12,800)
+CO Fold | Pot: 16bb (12,800)
+BTN Call 3.75bb (3,000) | Pot: 19.8bb (15,800)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 19.8bb (15,800)
+LJ Check | Pot: 19.8bb (15,800)
+BTN Check | Pot: 19.8bb (15,800)
+
+[SHOWDOWN]
+BB: 4hTh
+WINNER: BB | Pot: 19.8bb (15,800)
+
+====================
+
+[supercup] Lv.8
+[#1] CO Ks7s
+Board: 3h 5h Ts Qd Js
+Blinds: 500/1,000 (1,000)
+UTG Raise 2bb (2,000) | Pot: 4.5bb (4,500)
+HJ Fold | Pot: 4.5bb (4,500)
+CO Call 2bb (2,000) | Pot: 6.5bb (6,500)
+BTN Call 2bb (2,000) | Pot: 8.5bb (8,500)
+SB Fold | Pot: 8.5bb (8,500)
+BB Call 2bb (2,000) | Pot: 8.5bb (8,500)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 8.5bb (8,500)
+UTG Check | Pot: 8.5bb (8,500)
+CO Check | Pot: 8.5bb (8,500)
+BTN Check | Pot: 8.5bb (8,500)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 8.5bb (8,500)
+UTG Check | Pot: 8.5bb (8,500)
+CO Check | Pot: 8.5bb (8,500)
+BTN Check | Pot: 8.5bb (8,500)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 8.5bb (8,500)
+UTG Check | Pot: 8.5bb (8,500)
+CO Check | Pot: 8.5bb (8,500)
+BTN Check | Pot: 8.5bb (8,500)
+
+[SHOWDOWN]
+CO: Ks7s
+WINNER: CO | Pot: 8.5bb (8,500)
+
+====================
+
+[supercup] Lv.8
+[#2] HJ 6h6c
+Board: 2d Td 3s 7d 5d
+Blinds: 500/1,000 (1,000)
+UTG Raise 2bb (2,000) | Pot: 4.5bb (4,500)
+HJ Call 2bb (2,000) | Pot: 6.5bb (6,500)
+CO Fold | Pot: 6.5bb (6,500)
+BTN Fold | Pot: 6.5bb (6,500)
+SB Raise 7.5bb (7,500) | Pot: 13.5bb (13,500)
+BB Call 7.5bb (7,500) | Pot: 19bb (19,000)
+UTG Call 7.5bb (7,500) | Pot: 24.5bb (24,500)
+HJ Call 7.5bb (7,500) | Pot: 30bb (30,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+SB Check | Pot: 30bb (30,000)
+BB Check | Pot: 30bb (30,000)
+UTG Check | Pot: 30bb (30,000)
+HJ Bet 10bb (10,000) | Pot: 40bb (40,000)
+SB Call 10bb (10,000) | Pot: 50bb (50,000)
+BB Fold | Pot: 50bb (50,000)
+UTG Fold | Pot: 50bb (50,000)
+
+====== FLOP ======
+
+====== TURN ======
+SB ALL-IN 7.3bb (7,300) | Pot: 57.3bb (57,300)
+HJ CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+HJ: 6h6c vs SB: KhQd
+WINNER: SB | Pot: 57.3bb (57,300)
+
+====================
+
+[supercup] Lv.8
+[#3] LJ QdTd
+Board: 4h 6h Ts 9d 5h
+Blinds: 500/1,000 (1,000)
+UTG Raise 2.8bb (2,800) | Pot: 5.3bb (5,300)
+LJ Call 2.8bb (2,800) | Pot: 8.1bb (8,100)
+HJ Fold | Pot: 8.1bb (8,100)
+CO Fold | Pot: 8.1bb (8,100)
+BTN Fold | Pot: 8.1bb (8,100)
+SB Fold | Pot: 8.1bb (8,100)
+BB Fold | Pot: 8.1bb (8,100)
+
+====== PREFLOP ======
+
+====== FLOP ======
+UTG Check | Pot: 8.1bb (8,100)
+LJ Bet 12bb (12,000) | Pot: 20.1bb (20,100)
+UTG Call 12bb (12,000) | Pot: 32.1bb (32,100)
+
+====== FLOP ======
+
+====== TURN ======
+UTG Check | Pot: 32.1bb (32,100)
+LJ Bet 35bb (35,000) | Pot: 67.1bb (67,100)
+UTG ALL-IN 18.6bb (18,600) [Refund: 16,400] | Pot: 69.3bb (69,300)
+LJ CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+LJ: QdTd vs UTG: 9c9s
+WINNER: UTG | Pot: 69.3bb (69,300)
+
+====================
+
+[spuercup] Lv.9
+[#1] CO KhQc
+Board: 3s 4c Tc Qs 6d
+Blinds: 600/1,200 (1,200)
+UTG Raise 2.0833333333333335bb (2,500) | Pot: 4.6bb (5,500)
+LJ Fold | Pot: 4.6bb (5,500)
+HJ Call 2.0833333333333335bb (2,500) | Pot: 6.7bb (8,000)
+CO Raise 8.333333333333334bb (10,000) | Pot: 15bb (18,000)
+BTN Fold | Pot: 15bb (18,000)
+SB Fold | Pot: 15bb (18,000)
+BB Fold | Pot: 15bb (18,000)
+UTG Call 8.333333333333334bb (10,000) | Pot: 21.3bb (25,500)
+HJ Call 8.333333333333334bb (10,000) | Pot: 27.5bb (33,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+UTG Check | Pot: 27.5bb (33,000)
+HJ Check | Pot: 27.5bb (33,000)
+CO Bet 10bb (12,000) | Pot: 37.5bb (45,000)
+UTG Raise 25bb (30,000) | Pot: 62.5bb (75,000)
+HJ ALL-IN 49.4bb (59,300) | Pot: 111.9bb (134,300)
+CO Fold
+UTG CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+CO: KhQc vs HJ: 9cJc vs UTG: AhJs
+WINNER: UTG | Pot: 111.9bb (134,300)
+
+====================
+
+[spuercup] Lv.9
+[#2] BB 9d9c
+Blinds: 600/1,200 (1,200)
+UTG Fold | Pot: 2.5bb (3,000)
+LJ Raise 2.0833333333333335bb (2,500) | Pot: 4.6bb (5,500)
+HJ Fold | Pot: 4.6bb (5,500)
+CO Fold | Pot: 4.6bb (5,500)
+BTN Fold | Pot: 4.6bb (5,500)
+SB Raise 10.5bb (12,600) | Pot: 14.6bb (17,500)
+BB ALL-IN 53.3bb (63,900) | Pot: 67.8bb (81,400)
+LJ Fold
+SB Fold
+WINNER: BB | Pot: 67.8bb (81,400)
+
+====================
+
+[supercup] Lv.10
+[#1] LJ JdJc
+Board: Jh 2c Td Qs 2h
+Blinds: 1,000/1,500 (1,500)
+UTG Raise 2bb (3,000) | Pot: 4.7bb (7,000)
+LJ Call 2bb (3,000) | Pot: 6.7bb (10,000)
+HJ Fold | Pot: 6.7bb (10,000)
+CO Raise 7bb (10,500) | Pot: 13.7bb (20,500)
+BTN Fold | Pot: 13.7bb (20,500)
+SB Fold | Pot: 13.7bb (20,500)
+BB Fold | Pot: 13.7bb (20,500)
+UTG Call 7bb (10,500) | Pot: 18.7bb (28,000)
+LJ ALL-IN 56.7bb (85,000) | Pot: 75.3bb (113,000)
+CO ALL-IN CALL (39,800) (Short) [Refund: 34,750] → SHOWDOWN | Pot: 78.7bb (118,050)
+
+[SHOWDOWN]
+LJ: JdJc vs CO: AhKh vs UTG: 4h8d
+WINNER: LJ | Pot: 78.7bb (118,050)
+
+====================
+
+[supercup] Lv.10
+[#2] BTN Ad4c
+Board: 3s 5s 5h Jc Jd
+Blinds: 1,000/1,500 (1,500)
+UTG Fold | Pot: 2.7bb (4,000)
+HJ Fold | Pot: 2.7bb (4,000)
+CO Fold | Pot: 2.7bb (4,000)
+BTN Raise 2bb (3,000) | Pot: 4.7bb (7,000)
+SB Fold | Pot: 4.7bb (7,000)
+BB Call 2bb (3,000) | Pot: 4.7bb (7,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 4.7bb (7,000)
+BTN Check | Pot: 4.7bb (7,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 4.7bb (7,000)
+BTN Check | Pot: 4.7bb (7,000)
+
+====== TURN ======
+
+====== RIVER ======
+BB Bet 2.3333333333333335bb (3,500) | Pot: 7bb (10,500)
+BTN Call 2.3333333333333335bb (3,500) | Pot: 9.3bb (14,000)
+
+[SHOWDOWN]
+BTN: Ad4c vs BB: Qh8h
+WINNER: BTN | Pot: 9.3bb (14,000)
+
+====================
+
+[supercup] Lv.10
+[#3] BB 6d2s
+Board: 9h 3h 3s 8h 6c
+Blinds: 1,000/1,500 (1,500)
+UTG Raise 2bb (3,000) | Pot: 4.7bb (7,000)
+HJ Call 2bb (3,000) | Pot: 6.7bb (10,000)
+CO Fold | Pot: 6.7bb (10,000)
+BTN Fold | Pot: 6.7bb (10,000)
+SB ALL-IN 30.0bb (45,000) | Pot: 36.7bb (55,000)
+BB Fold
+UTG RE-JAM (100,000) | Pot: 103.3bb (155,000)
+HJ CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+BB: 6d2s vs HJ: QsJd vs SB: AcTc vs UTG: Ad9c
+WINNER: UTG | Pot: 103.3bb (155,000)
+
+====================
+
+[supercup] Lv.10
+[#4] BTN Ac8c
+Board: Ah 8d Jh 7c Ks
+Blinds: 1,000/1,500 (1,500)
+UTG Fold | Pot: 2.7bb (4,000)
+CO Raise 2.6666666666666665bb (4,000) | Pot: 5.3bb (8,000)
+BTN Call 2.6666666666666665bb (4,000) | Pot: 8bb (12,000)
+SB Fold | Pot: 8bb (12,000)
+BB Call 2.6666666666666665bb (4,000) | Pot: 8.7bb (13,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 8.7bb (13,000)
+CO ALL-IN 30.7bb (46,100) | Pot: 39.4bb (59,100)
+BTN CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+BTN: Ac8c
+WINNER: BTN | Pot: 39.4bb (59,100)
+
+====================
+
+[supercup] Lv.12
+[#1] SB 9hJc
+Board: Jd 7h Kh 3d 5d
+Blinds: 1,500/2,500 (2,500)
+UTG Raise 2.4bb (6,000) | Pot: 5bb (12,500)
+UTG+1 Raise 6.6bb (16,500) | Pot: 11.6bb (29,000)
+LJ Fold | Pot: 11.6bb (29,000)
+HJ Fold | Pot: 11.6bb (29,000)
+CO Fold | Pot: 11.6bb (29,000)
+BTN Fold | Pot: 11.6bb (29,000)
+SB Fold | Pot: 11.6bb (29,000)
+BB Fold | Pot: 11.6bb (29,000)
+UTG Raise 24.8bb (62,000) | Pot: 34bb (85,000)
+UTG+1 ALL-IN 62.0bb (155,000) | Pot: 96bb (240,000)
+UTG CALL (Cover) → SHOWDOWN
+
+[SHOWDOWN]
+SB: 9hJc vs UTG: AcQc vs UTG+1: QhQd
+WINNER: UTG+1 | Pot: 96.0bb (240,000)
+
+====================
+
+[supercup] Lv.12
+[#2] HJ Ad7d
+Board: 7h 4c Ts Js 5h
+Blinds: 1,500/2,500 (2,500)
+UTG Fold | Pot: 2.6bb (6,500)
+HJ Raise 2bb (5,000) | Pot: 4.6bb (11,500)
+CO Call 2bb (5,000) | Pot: 6.6bb (16,500)
+BTN Call 2bb (5,000) | Pot: 8.6bb (21,500)
+SB Call 2bb (5,000) | Pot: 10bb (25,000)
+BB Fold | Pot: 10bb (25,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+SB Check | Pot: 10bb (25,000)
+HJ Check | Pot: 10bb (25,000)
+CO Bet 4bb (10,000) | Pot: 14bb (35,000)
+BTN Fold | Pot: 14bb (35,000)
+SB Fold | Pot: 14bb (35,000)
+HJ Call 4bb (10,000) | Pot: 18bb (45,000)
+
+====== FLOP ======
+
+====== TURN ======
+HJ Check | Pot: 18bb (45,000)
+CO Check | Pot: 18bb (45,000)
+
+====== TURN ======
+
+====== RIVER ======
+HJ Check | Pot: 18bb (45,000)
+CO Bet 6.4bb (16,000) | Pot: 24.4bb (61,000)
+HJ Call 6.4bb (16,000) | Pot: 30.8bb (77,000)
+
+[SHOWDOWN]
+HJ: Ad7d vs CO: AsTh
+WINNER: CO | Pot: 30.8bb (77,000)
+
+====================
+
+[supercup] Lv.13
+[#1] BB 6d7d
+Board: Ad 2d 3s 6s 7s
+Blinds: 2,000/3,000 (3,000)
+UTG Fold | Pot: 2.7bb (8,000)
+LJ Fold | Pot: 2.7bb (8,000)
+HJ Fold | Pot: 2.7bb (8,000)
+CO Raise 2.1666666666666665bb (6,500) | Pot: 4.8bb (14,500)
+BTN Fold | Pot: 4.8bb (14,500)
+SB Fold | Pot: 4.8bb (14,500)
+BB Call 2.1666666666666665bb (6,500) | Pot: 5bb (15,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 5bb (15,000)
+CO Bet 3.1666666666666665bb (9,500) | Pot: 8.2bb (24,500)
+BB Call 3.1666666666666665bb (9,500) | Pot: 11.3bb (34,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 11.3bb (34,000)
+CO Bet 7.333333333333333bb (22,000) | Pot: 18.7bb (56,000)
+BB Call 7.333333333333333bb (22,000) | Pot: 26bb (78,000)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 26bb (78,000)
+CO Check | Pot: 26bb (78,000)
+
+[SHOWDOWN]
+BB: 6d7d
+WINNER: BB | Pot: 26.0bb (78,000)
+
+====================
+
+[supercup] Lv.14
+[#1] BB 5d9d
+Board: Js 9s 4s Qh 5c
+Blinds: 2,000/4,000 (4,000)
+UTG Fold | Pot: 2.5bb (10,000)
+HJ Fold | Pot: 2.5bb (10,000)
+CO Fold | Pot: 2.5bb (10,000)
+BTN Fold | Pot: 2.5bb (10,000)
+SB ALL-IN 3.8bb (15,000) | Pot: 6.3bb (25,000)
+BB CALL (Cover) → SHOWDOWN | Pot: 8.1bb (32,200)
+
+[SHOWDOWN]
+BB: 5d9d vs SB: JhTc
+WINNER: BB | Pot: 8.1bb (32,200)
+
+====================
+
+[supercup] Lv.15
+[#1] CO AcTc
+Board: Jh Jd 8d 9h 4c
+Blinds: 2,500/5,000 (5,000)
+UTG Raise 2bb (10,000) | Pot: 4.5bb (22,500)
+LJ Fold | Pot: 4.5bb (22,500)
+HJ Fold | Pot: 4.5bb (22,500)
+CO Raise 5bb (25,000) | Pot: 9.5bb (47,500)
+BTN Fold | Pot: 9.5bb (47,500)
+SB Fold | Pot: 9.5bb (47,500)
+BB Fold | Pot: 9.5bb (47,500)
+UTG Call 5bb (25,000) | Pot: 12.5bb (62,500)
+
+====== PREFLOP ======
+
+====== FLOP ======
+UTG Check | Pot: 12.5bb (62,500)
+CO Check | Pot: 12.5bb (62,500)
+
+====== FLOP ======
+
+====== TURN ======
+UTG Check | Pot: 12.5bb (62,500)
+CO Bet 5bb (25,000) | Pot: 17.5bb (87,500)
+UTG Call 5bb (25,000) | Pot: 22.5bb (112,500)
+
+====== TURN ======
+
+====== RIVER ======
+UTG Check | Pot: 22.5bb (112,500)
+CO Check | Pot: 22.5bb (112,500)
+
+[SHOWDOWN]
+CO: AcTc vs UTG: As8s
+WINNER: UTG | Pot: 22.5bb (112,500)
+
+====================
+
+[supercup] Lv.15
+[#2] HJ Qh8h
+Board: 7s 7c 8d 5s 3d
+Blinds: 2,500/5,000 (5,000)
+UTG Raise 2.2bb (11,000) | Pot: 4.7bb (23,500)
+LJ Fold | Pot: 4.7bb (23,500)
+HJ Call 2.2bb (11,000) | Pot: 6.9bb (34,500)
+CO Fold | Pot: 6.9bb (34,500)
+BTN Fold | Pot: 6.9bb (34,500)
+SB Fold | Pot: 6.9bb (34,500)
+BB Call 2.2bb (11,000) | Pot: 7.1bb (35,500)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 7.1bb (35,500)
+UTG Bet 4.4bb (22,000) | Pot: 11.5bb (57,500)
+HJ Call 4.4bb (22,000) | Pot: 15.9bb (79,500)
+BB Fold | Pot: 15.9bb (79,500)
+
+====== FLOP ======
+
+====== TURN ======
+UTG Bet 7bb (35,000) | Pot: 22.9bb (114,500)
+HJ Call 7bb (35,000) | Pot: 29.9bb (149,500)
+
+====== TURN ======
+
+====== RIVER ======
+UTG Check | Pot: 29.9bb (149,500)
+HJ Check | Pot: 29.9bb (149,500)
+
+[SHOWDOWN]
+HJ: Qh8h vs UTG: Ah5h
+WINNER: HJ | Pot: 29.9bb (149,500)
+
+====================
+
+[supercup] Lv.15
+[#3] BTN AcAd
+Board: As 3c 2h Ks 6c
+Blinds: 2,500/5,000 (5,000)
+UTG Fold | Pot: 2.5bb (12,500)
+LJ Fold | Pot: 2.5bb (12,500)
+HJ Fold | Pot: 2.5bb (12,500)
+CO Fold | Pot: 2.5bb (12,500)
+BTN Raise 3bb (15,000) | Pot: 5.5bb (27,500)
+SB Fold | Pot: 5.5bb (27,500)
+BB Call 3bb (15,000) | Pot: 6.5bb (32,500)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 6.5bb (32,500)
+BTN Bet 2bb (10,000) | Pot: 8.5bb (42,500)
+BB Call 2bb (10,000) | Pot: 10.5bb (52,500)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 10.5bb (52,500)
+BTN Bet 6bb (30,000) | Pot: 16.5bb (82,500)
+BB Call 6bb (30,000) | Pot: 22.5bb (112,500)
+
+====== TURN ======
+
+====== RIVER ======
+BB ALL-IN 13.4bb (67,000) | Pot: 35.9bb (179,500)
+BTN CALL (Cover) → SHOWDOWN | Pot: 49.3bb (246,500)
+
+[SHOWDOWN]
+BTN: AcAd vs BB: 5c7c
+WINNER: BTN | Pot: 49.3bb (246,500)
+
+====================
+
+[supercup] Lv.16
+[#1] BB 9hTd
+Board: Ks 6s 8h 8c 7d
+Blinds: 3,000/6,000 (6,000)
+UTG Raise 2bb (12,000) | Pot: 4.5bb (27,000)
+CO Fold | Pot: 4.5bb (27,000)
+BTN Call 2bb (12,000) | Pot: 6.5bb (39,000)
+SB Fold | Pot: 6.5bb (39,000)
+BB Call 2bb (12,000) | Pot: 6.5bb (39,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 6.5bb (39,000)
+UTG Bet 1.1666666666666667bb (7,000) | Pot: 7.7bb (46,000)
+BTN Fold | Pot: 7.7bb (46,000)
+BB Call 1.1666666666666667bb (7,000) | Pot: 8.8bb (53,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 8.8bb (53,000)
+UTG Check | Pot: 8.8bb (53,000)
+
+====== TURN ======
+
+====== RIVER ======
+BB ALL-IN 46.7bb (280,000) | Pot: 55.5bb (333,000)
+UTG Fold
+WINNER: BB | Pot: 55.5bb (333,000)
+
+====================
+
+[supercup] Lv.18
+[#1] UTG AcQh
+Board: Ad Kd Jh 2h 4h
+Blinds: 5,000/10,000 (10,000)
+UTG Raise 2bb (20,000) | Pot: 4.5bb (45,000)
+LJ Fold | Pot: 4.5bb (45,000)
+HJ Fold | Pot: 4.5bb (45,000)
+CO Fold | Pot: 4.5bb (45,000)
+BTN Fold | Pot: 4.5bb (45,000)
+SB Fold | Pot: 4.5bb (45,000)
+BB Call 2bb (20,000) | Pot: 4.5bb (45,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 4.5bb (45,000)
+UTG Bet 2bb (20,000) | Pot: 6.5bb (65,000)
+BB Call 2bb (20,000) | Pot: 8.5bb (85,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB Check | Pot: 8.5bb (85,000)
+UTG Bet 5bb (50,000) | Pot: 13.5bb (135,000)
+BB Call 5bb (50,000) | Pot: 18.5bb (185,000)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 18.5bb (185,000)
+UTG Check | Pot: 18.5bb (185,000)
+
+[SHOWDOWN]
+UTG: AcQh vs BB: 6d7d
+WINNER: UTG | Pot: 18.5bb (185,000)
+
+====================
+
+[supercup] Lv.18
+[#2] CO JsTs
+Board: Td 2d Jc 6d 5c
+Blinds: 5,000/10,000 (10,000)
+UTG Fold | Pot: 2.5bb (25,000)
+LJ Fold | Pot: 2.5bb (25,000)
+HJ Fold | Pot: 2.5bb (25,000)
+CO Raise 2bb (20,000) | Pot: 4.5bb (45,000)
+BTN Raise 10.7bb (107,000) | Pot: 15.2bb (152,000)
+SB Fold | Pot: 15.2bb (152,000)
+BB Fold | Pot: 15.2bb (152,000)
+CO Call 10.7bb (107,000) | Pot: 23.9bb (239,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+CO ALL-IN 50.0bb (500,000) | Pot: 73.9bb (739,000)
+BTN ALL-IN CALL (5,000) (Short) [Refund: 495,000] → SHOWDOWN | Pot: 24.9bb (249,000)
+
+[SHOWDOWN]
+CO: JsTs vs BTN: AcKc
+WINNER: CO | Pot: 24.9bb (249,000)
+
+====================
+
+[supercup] Lv.18
+[#3] BB 8c7d
+Board: 2c 3h 3s 6s
+Blinds: 5,000/10,000 (10,000)
+UTG Fold | Pot: 2.5bb (25,000)
+LJ Fold | Pot: 2.5bb (25,000)
+HJ Fold | Pot: 2.5bb (25,000)
+CO Fold | Pot: 2.5bb (25,000)
+BTN Fold | Pot: 2.5bb (25,000)
+SB Raise 2.2bb (22,000) | Pot: 4.2bb (42,000)
+BB Call 2.2bb (22,000) | Pot: 4.4bb (44,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+SB Bet 1.8bb (18,000) | Pot: 6.2bb (62,000)
+BB Raise 7bb (70,000) | Pot: 13.2bb (132,000)
+SB Call 7bb (70,000) | Pot: 18.4bb (184,000)
+
+====== FLOP ======
+
+====== TURN ======
+SB Check | Pot: 18.4bb (184,000)
+BB Bet 15bb (150,000) | Pot: 33.4bb (334,000)
+SB Fold | Pot: 33.4bb (334,000)
+WINNER: BB | Pot: 33.4bb (334,000)
+
+====================
+
+[supercup] Lv.19
+[#1] SB 6dJd
+Blinds: 6,000/12,000 (12,000)
+UTG Fold | Pot: 2.5bb (30,000)
+LJ Fold | Pot: 2.5bb (30,000)
+HJ Fold | Pot: 2.5bb (30,000)
+CO Fold | Pot: 2.5bb (30,000)
+BTN Fold | Pot: 2.5bb (30,000)
+SB ALL-IN 64.2bb (770,000) | Pot: 66.7bb (800,000)
+BB Fold
+WINNER: SB | Pot: 66.7bb (800,000)
+
+====================
+
+[supercup] Lv.19
+[#2] BB 8c8d
+Board: 3s 2d 7d 2h Kh
+Blinds: 6,000/12,000 (12,000)
+UTG Fold | Pot: 2.5bb (30,000)
+LJ Fold | Pot: 2.5bb (30,000)
+HJ Fold | Pot: 2.5bb (30,000)
+CO Raise 2bb (24,000) | Pot: 4.5bb (54,000)
+BTN Fold | Pot: 4.5bb (54,000)
+SB Fold | Pot: 4.5bb (54,000)
+BB Call 2bb (24,000) | Pot: 4.5bb (54,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Check | Pot: 4.5bb (54,000)
+CO Check | Pot: 4.5bb (54,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB Bet 2.5bb (30,000) | Pot: 7bb (84,000)
+CO Call 2.5bb (30,000) | Pot: 9.5bb (114,000)
+
+====== TURN ======
+
+====== RIVER ======
+BB Check | Pot: 9.5bb (114,000)
+CO Bet 6.666666666666667bb (80,000) | Pot: 16.2bb (194,000)
+BB Call 6.666666666666667bb (80,000) | Pot: 22.8bb (274,000)
+
+[SHOWDOWN]
+BB: 8c8d vs CO: KcTs
+WINNER: CO | Pot: 22.8bb (274,000)
+
+====================
+
+[supercup] Lv.19
+[#3] UTG AhQc
+Board: 6s 8d 4h
+Blinds: 6,000/12,000 (12,000)
+UTG Raise 2.5bb (30,000) | Pot: 5bb (60,000)
+LJ Call 2.5bb (30,000) | Pot: 7.5bb (90,000)
+HJ Fold | Pot: 7.5bb (90,000)
+CO Call 2.5bb (30,000) | Pot: 10bb (120,000)
+BTN Fold | Pot: 10bb (120,000)
+SB Fold | Pot: 10bb (120,000)
+BB Fold | Pot: 10bb (120,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+UTG Check | Pot: 10bb (120,000)
+LJ Bet 3.75bb (45,000) | Pot: 13.8bb (165,000)
+CO Fold | Pot: 13.8bb (165,000)
+UTG Fold | Pot: 13.8bb (165,000)
+WINNER: LJ | Pot: 13.8bb (165,000)
+
+====================
+
+[supercup] Lv.19
+[#4] BB KhKc
+Board: Js Jh 6d 8c As
+Blinds: 6,000/12,000 (12,000)
+UTG Fold | Pot: 2.5bb (30,000)
+UTG+1 Raise 3.3333333333333335bb (40,000) | Pot: 5.8bb (70,000)
+LJ Fold | Pot: 5.8bb (70,000)
+HJ Fold | Pot: 5.8bb (70,000)
+CO Fold | Pot: 5.8bb (70,000)
+BTN Fold | Pot: 5.8bb (70,000)
+SB Fold | Pot: 5.8bb (70,000)
+BB Raise 15bb (180,000) | Pot: 18.8bb (226,000)
+UTG+1 Call 15bb (180,000) | Pot: 30.5bb (366,000)
+
+====== PREFLOP ======
+
+====== FLOP ======
+BB Bet 12.5bb (150,000) | Pot: 43bb (516,000)
+UTG+1 Call 12.5bb (150,000) | Pot: 55.5bb (666,000)
+
+====== FLOP ======
+
+====== TURN ======
+BB ALL-IN 23.3bb (280,000) | Pot: 78.8bb (946,000)
+UTG+1 CALL (Cover) → SHOWDOWN | Pot: 102.1bb (1,225,600)
+
+[SHOWDOWN]
+BB: KhKc vs UTG+1: 8s8h
+WINNER: UTG+1 | Pot: 102.1bb (1,225,600)
+
+====================
+
