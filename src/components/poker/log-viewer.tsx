@@ -134,15 +134,39 @@ function EventCard({ event }: { event: HandEvent }) {
       const e = event as ShowdownEvent;
       const hands = Object.entries(e.hands).filter(([, info]) => info.cards);
       return (
-        <div className="my-2 py-2 px-3 rounded-xl bg-violet-50 border border-violet-100">
-          <div className="text-[10px] font-bold text-violet-600 mb-1.5">SHOWDOWN</div>
-          <div className="flex flex-wrap gap-3">
+        <div className="my-3 rounded-2xl bg-gradient-to-br from-violet-50 to-purple-50 border border-violet-200 overflow-hidden">
+          {/* Header */}
+          <div className="px-4 py-2 bg-gradient-to-r from-violet-500 to-purple-500">
+            <div className="flex items-center gap-2">
+              <span className="text-base">🃏</span>
+              <span className="text-xs font-bold text-white tracking-wide">SHOWDOWN</span>
+            </div>
+          </div>
+
+          {/* Hands */}
+          <div className="p-3 space-y-2">
             {hands.map(([pos, info]) => (
-              <div key={pos} className="flex items-center gap-1.5">
-                <span className="text-[11px] font-medium text-violet-500">{pos}</span>
-                <span className="font-mono text-[11px] font-bold text-slate-700">
-                  {(info.cards as string[]).join(' ')}
-                </span>
+              <div key={pos} className="flex items-center justify-between bg-white/70 rounded-xl px-3 py-2">
+                <div className="flex items-center gap-3">
+                  {/* Position badge */}
+                  <span className="w-12 text-center px-2 py-1 rounded-lg bg-violet-100 text-violet-700 text-[11px] font-bold">
+                    {pos}
+                  </span>
+                  {/* Cards */}
+                  <div className="flex gap-1">
+                    {(info.cards as string[]).map((card, i) => (
+                      <span key={i} className="px-2 py-1 rounded-lg bg-white border border-slate-200 text-xs font-mono font-bold text-slate-800 shadow-sm">
+                        {card}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                {/* Hand rank */}
+                {info.handRank && (
+                  <span className="text-[10px] font-medium text-violet-500 bg-violet-100 px-2 py-1 rounded-md">
+                    {info.handRank}
+                  </span>
+                )}
               </div>
             ))}
           </div>
@@ -153,25 +177,38 @@ function EventCard({ event }: { event: HandEvent }) {
     case 'pot_awarded': {
       const e = event as PotAwardedEvent;
       return (
-        <div className="my-2 py-2.5 px-3 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-100">
-          <div className="flex items-center justify-between">
+        <div className="my-3 rounded-2xl bg-gradient-to-br from-amber-50 via-yellow-50 to-emerald-50 border border-amber-200 overflow-hidden">
+          {/* Header */}
+          <div className="px-4 py-2 bg-gradient-to-r from-amber-400 via-yellow-400 to-emerald-400">
             <div className="flex items-center gap-2">
-              <span className="text-lg">🏆</span>
-              <div>
-                <div className="text-[10px] text-emerald-600 font-medium">
-                  {e.isChop ? 'CHOP' : 'WINNER'}
-                </div>
-                <div className="text-sm font-bold text-emerald-700">
-                  {e.winners.join(', ')}
-                </div>
-              </div>
+              <span className="text-xl">🏆</span>
+              <span className="text-sm font-bold text-white drop-shadow">
+                {e.isChop ? 'CHOP!' : 'WINNER!'}
+              </span>
             </div>
-            <div className="text-right">
-              <div className="font-mono text-lg font-bold text-emerald-600">
-                {formatBB(e.amountBB)}bb
+          </div>
+
+          {/* Content */}
+          <div className="p-4">
+            <div className="flex items-center justify-between">
+              {/* Winners */}
+              <div className="flex flex-wrap gap-2">
+                {e.winners.map((winner) => (
+                  <div key={winner} className="flex items-center gap-2 bg-white rounded-xl px-3 py-2 shadow-sm border border-emerald-100">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400" />
+                    <span className="text-sm font-bold text-emerald-700">{winner}</span>
+                  </div>
+                ))}
               </div>
-              <div className="text-[10px] text-emerald-400">
-                {formatChips(e.amount)}
+
+              {/* Pot amount */}
+              <div className="text-right bg-white rounded-xl px-4 py-2 shadow-sm border border-amber-100">
+                <div className="font-mono text-xl font-bold text-amber-600">
+                  {formatBB(e.amountBB)}bb
+                </div>
+                <div className="text-[10px] text-slate-400">
+                  {formatChips(e.amount)} chips
+                </div>
               </div>
             </div>
           </div>

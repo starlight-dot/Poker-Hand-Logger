@@ -7,6 +7,7 @@ import type {
   HoleCardsEvent,
   StreetEvent,
   PotAwardedEvent,
+  ShowdownEvent,
   ActionType,
 } from '../poker/types';
 import { getPositions, getFirstActor, getNextActor, getSurvivors } from '../poker/position';
@@ -16,7 +17,7 @@ import { calculateInitialPot, calculateInitialCommitments } from '../poker/pot';
 import { getPhaseAfterStreet } from '../poker/street';
 import { chipsToBB } from '../../lib/chips';
 import { createSnapshot } from './snapshot';
-import { determineWinner } from '../poker/hand-evaluator';
+import { determineWinner, evaluateHand } from '../poker/hand-evaluator';
 
 // ─── Helper: 스냅샷을 history에 추가하는 패턴 ───
 
@@ -670,6 +671,47 @@ export function applyShowdownWizard(state: HandState, action: Extract<HandAction
 
 export function applyFinalize(state: HandState, action: Extract<HandAction, { type: 'FINALIZE' }>): HandState {
   const bb = state.blinds.bb;
+  const newEvents = [...state.events];
+
+  // 쇼다운 핸드가 있으면 ShowdownEvent 생성 (핸드 랭크 포함)
+  let handDesc: string | null = null;
+  if (Object.keys(state.showdownHands).length > 0) {
+    const showdownHands: Record<string, { cards: [Card, Card] | null; handRank?: string }> = {};
+
+    for (const [pos, cards] of Object.entries(state.showdownHands)) {
+      if (cards && cards !== 'muck') {
+        let handRank: string | undefined;
+        // 보드가 있으면 핸드 랭크 계산
+        if (state.board.length >= 3) {
+          try {
+            const evalResult = evaluateHand(cards as [Card, Card], state.board);
+            handRank = evalResult.description;
+          } catch {
+            // pokersolver 에러 무시
+          }
+        }
+        showdownHands[pos] = { cards: cards as [Card, Card], handRank };
+      } else {
+        showdownHands[pos] = { cards: null };
+      }
+    }
+
+    const showdownEvent: ShowdownEvent = {
+      type: 'showdown',
+      hands: showdownHands,
+    };
+    newEvents.push(showdownEvent);
+
+    // 승리 핸드 설명 생성
+    if (state.board.length >= 3) {
+      try {
+        const result = determineWinner(state.showdownHands, state.board);
+        handDesc = result.winningHandDesc || null;
+      } catch {
+        // pokersolver 에러 무시
+      }
+    }
+  }
 
   const potAwardedEvent: PotAwardedEvent = {
     type: 'pot_awarded',
@@ -678,24 +720,14 @@ export function applyFinalize(state: HandState, action: Extract<HandAction, { ty
     amountBB: chipsToBB(state.pot, bb),
     isChop: action.isChop,
   };
-
-  // 보드가 있고 쇼다운 핸드가 있으면 승리 핸드 설명 생성
-  let handDesc: string | null = null;
-  if (state.board.length >= 3 && Object.keys(state.showdownHands).length > 0) {
-    try {
-      const result = determineWinner(state.showdownHands, state.board);
-      handDesc = result.winningHandDesc || null;
-    } catch {
-      // pokersolver 에러 무시
-    }
-  }
+  newEvents.push(potAwardedEvent);
 
   return {
     ...state,
     phase: 'complete',
     winners: action.winners,
     winningHandDesc: handDesc,
-    events: [...state.events, potAwardedEvent],
+    events: newEvents,
   };
 }
 
